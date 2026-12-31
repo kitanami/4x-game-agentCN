@@ -5,6 +5,7 @@
 Build AI bots that play Rise of Kingdoms, Evony, Lords Mobile, Kingshot,
 and other city-building strategy games — using vision + reasoning at **99% lower cost**
 than pure LLM approaches.
+目前仅针对<kingshot>国际服中文版进行开发,无法保证对于其他语种兼容性
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
